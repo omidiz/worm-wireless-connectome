@@ -1,0 +1,48 @@
+# Raw and derived data: never committed; re-create with scripts/download_data.py
+data/*
+!data/README.md
+
+# Large result files (keep small tables/figures under results/ in git)
+results/**/*.npy
+results/**/*.npz
+results/**/*.h5
+results/**/*.hdf5
+results/**/*.pkl
+results/**/*.parquet
+results/**/*.zip
+results/**/*.tar*
+
+# Data formats anywhere outside data/ (safety net)
+*.h5
+*.hdf5
+*.mat
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.npz
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+paper/*.fdb_latexmk
+paper/*.fls
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

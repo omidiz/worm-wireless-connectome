@@ -1,0 +1,16 @@
+# Pinned versions (checked on PyPI 2026-12-09; installed together on Python 3.13).
+# Several pins require Python >= 3.12. On Kaggle, check `python --version` first;
+# if a pin must change, change it here and record why in notes/decisions.md.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+networkx==3.7
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+statsmodels==0.15.0
+openpyxl==3.1.5
+h5py==3.16.0
+requests==2.34.2
+tqdm==4.70.1
+pyyaml==6.0.4
