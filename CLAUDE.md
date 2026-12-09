@@ -130,4 +130,4 @@ python scripts/kaggle_run.py --branch X --no-push --skip-install  # dry run
 
 ## Status
 
-Phase 0 (setup + Kaggle runner) done. Phase 1: literature / novelty check. See notes/research_log.md.
+Phase 1 (novelty check) done; see notes/lit_review.md (Verdict). Next: user picks the sharpened question, then Phase 2 (data + Creamer 2024 baseline). See notes/research_log.md.
