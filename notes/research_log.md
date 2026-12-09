@@ -59,3 +59,45 @@ open questions, next step, and the commit hash.
 **Next step**
 - User runs the smoke-test job on Kaggle (GPU on) to validate the pipeline.
 - Phase 1: literature / novelty check.
+
+---
+
+## 2026-12-09 - Phase 1: novelty check (literature)
+
+**What was done**
+- Harvested all works citing Randi 2023 and Ripoll-Sanchez 2023 (+ preprint)
+  from OpenAlex; keyword-flagged and hand-screened all titles.
+- Keyword searches: OpenAlex (6 queries), Europe PMC (4), arXiv (2), PubMed
+  abstracts; lab-by-lab screen (Leifer, Schafer, Beets, Zimmer; 2023-2026).
+- Read full texts of Randi 2023, Ripoll-Sanchez 2023, Creamer 2024,
+  Dvali 2025, Sunil 2026, Reyner-Fuentes 2026, Li 2026, Kinger 2026,
+  Ortega de Farias 2025; abstracts for the rest. Wrote notes/lit_review.md.
+
+**Commands**
+- `python scripts/lit_citing_works.py` (network only, no randomness;
+  output results/lit/citing_works.csv, retrieved 2026-12-09)
+
+**Results**
+- 320 unique citing works (189 cite Randi, 184 Ripoll-Sanchez, 21 the
+  preprint); 111 keyword candidates.
+- Closest prior work: Creamer, Leifer & Pillow 2024 (bioRxiv, unreviewed):
+  wired-connectome-constrained LDS reaches relative correlation 0.92
+  (model-data STAM r = 0.15 vs. train-test r = 0.16); an all-to-all model
+  does not improve on average but improves on 56 extrasynaptic pairs
+  (p = 0.011). They never use the neuropeptide connectome itself.
+- Randi 2023: anatomy-model R^2 < 0; 53 unc-31-dependent candidate pairs.
+- No paper found that adds the Ripoll-Sanchez peptide layer to a dynamical
+  model and tests it on held-out atlas data, ablates peptide-receptor
+  couples, or uses unc-31 data as a model control.
+- Blocked hosts: scholar.google.com (403), www.biorxiv.org (403);
+  Semantic Scholar API rate-limited (429); Europe PMC intermittent 503.
+
+**Open questions**
+- Which sharpened question (lit_review.md, Verdict) to adopt (user decision).
+- Sale 2026 and Lee 2026 full texts unread (bioRxiv blocked).
+- Where the atlas data live (OSF E2SYT vs DANDI 001075) and whether the
+  unc-31 recordings are included.
+
+**Next step**
+- User chooses the question; then Phase 2: verify data URLs, fill
+  scripts/download_data.py, reproduce the Creamer 2024 baseline on Kaggle.

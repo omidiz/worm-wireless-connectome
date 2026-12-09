@@ -37,3 +37,12 @@ considered, reason, and what would make us revisit it.
 - The CPU baseline in smoke_test.py uses numpy, not torch-CPU: the
   MKL-based torch CPU wheel hung in batched torch.linalg.solve in a local
   test (repeated "oneMKL ERROR ... DLASWP").
+
+## 2026-12-09 - Research question to be sharpened (PROPOSED, awaiting user)
+- Finding: the naive question ("does adding the peptide layer improve overall
+  prediction?") is close to Creamer et al. 2024's all-to-all test, which was
+  null on average; the aggregate peptide network has density 0.34-0.44.
+- Proposal: (1) specificity of the peptide prior vs density-matched nulls,
+  (2) WT vs unc-31 double dissociation, (3) couple-level and diffusion-range
+  ablations. See notes/lit_review.md, Verdict.
+- Baseline to reproduce first: Creamer et al. 2024 connectome-constrained LDS.
