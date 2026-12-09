@@ -1,0 +1,9 @@
+{
+  "name": "smoke-test",
+  "description": "Check the Kaggle environment: usable CPU cores, parallel speed-up, serial-vs-parallel reproducibility, GPU availability and speed. Infrastructure only, no research data.",
+  "install": true,
+  "continue_on_error": false,
+  "steps": [
+    "python scripts/smoke_test.py --seed 0"
+  ]
+}

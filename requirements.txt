@@ -1,6 +1,9 @@
 # Pinned versions (checked on PyPI 2026-12-09; installed together on Python 3.13).
 # Several pins require Python >= 3.12. On Kaggle, check `python --version` first;
 # if a pin must change, change it here and record why in notes/decisions.md.
+# torch is deliberately NOT pinned: on Kaggle we use the preinstalled,
+# CUDA-matched build for the GPU (see notes/decisions.md); its version is
+# recorded in every run's run.json.
 numpy==2.5.5
 scipy==1.18.1
 pandas==3.1.2
@@ -13,4 +16,6 @@ openpyxl==3.1.5
 h5py==3.16.0
 requests==2.34.2
 tqdm==4.70.1
+joblib==1.6.0
+threadpoolctl==3.8.0
 pyyaml==6.0.4
